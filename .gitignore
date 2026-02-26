@@ -39,3 +39,13 @@
 
 # debug information files
 *.dwo
+
+# PlatformIO
+.pio/
+
+# macOS
+.DS_Store
+
+# IDE / editor
+.vscode/
+.windsurf/
